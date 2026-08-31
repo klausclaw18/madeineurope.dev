@@ -4,17 +4,17 @@ This catalog is generated from `data/` and is meant for developers browsing the 
 
 Last research pass: **2026-06-20**
 
-- **43** tools and services
+- **44** tools and services
 - **9** developer categories
 - **17** represented origins
-- **26** entries flagged as open-source or open components
+- **27** entries flagged as open-source or open components
 - **18** self-hostable entries
 
 ## Browse by Category
 
 - [Developer Tools](#developer-tools) - 4 entries
 - [Cloud & Hosting](#cloud-hosting) - 5 entries
-- [Security & Auth](#security-auth) - 5 entries
+- [Security & Auth](#security-auth) - 6 entries
 - [Analytics & Monitoring](#analytics-monitoring) - 4 entries
 - [Hardware & IoT](#hardware-iot) - 5 entries
 - [Databases & Storage](#databases-storage) - 5 entries
@@ -64,6 +64,7 @@ Common use cases: `add passkeys and SSO`, `manage secrets and passwords`, `prote
 
 | Tool | Category | Origin | Model | Developer use cases |
 | --- | --- | --- | --- | --- |
+| [Authier](https://www.authier.pm/) | Security & Auth | Czech Republic | open-source, free, cloud, desktop | manage developer credentials; store TOTP codes; approve new vault devices |
 | [Hanko](https://www.hanko.io) | Security & Auth | Germany | open-source, open-core, cloud, self-hosted | add passkeys; replace passwords; build login flows |
 | [Nitrokey](https://www.nitrokey.com) | Security & Auth | Germany | open-source, hardware, hardware | use hardware-backed MFA; protect signing keys; secure developer laptops |
 | [Passbolt](https://www.passbolt.com) | Security & Auth | Luxembourg | open-source, open-core, cloud, self-hosted | share team passwords; self-host password management; manage developer credentials |
@@ -156,7 +157,7 @@ Common use cases: `accept European payment methods`, `bill subscriptions`, `supp
 ## Browse by Country
 
 - **Austria / Germany**: [CrateDB](https://cratedb.com)
-- **Czech Republic**: [JetBrains IntelliJ Platform](https://www.jetbrains.com/idea/), [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/)
+- **Czech Republic**: [Authier](https://www.authier.pm/), [JetBrains IntelliJ Platform](https://www.jetbrains.com/idea/), [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/)
 - **Estonia**: [Plausible Analytics](https://plausible.io)
 - **Finland**: [UpCloud](https://upcloud.com/)
 - **France**: [Brevo](https://www.brevo.com), [Lago](https://www.getlago.com), [Mailjet](https://www.mailjet.com), [Mistral AI](https://mistral.ai), [OVHcloud](https://www.ovhcloud.com/), [Scaleway](https://www.scaleway.com/)
@@ -176,8 +177,8 @@ Common use cases: `accept European payment methods`, `bill subscriptions`, `supp
 ## Browse by Deployment
 
 - **api**: [Adyen](https://www.adyen.com), [Aleph Alpha](https://aleph-alpha.com), [Brevo](https://www.brevo.com), [DeepL](https://www.deepl.com), [GoCardless](https://gocardless.com), [Jina AI](https://jina.ai), [Mailjet](https://www.mailjet.com), [Mistral AI](https://mistral.ai)
-- **cloud**: [Adyen](https://www.adyen.com), [Aleph Alpha](https://aleph-alpha.com), [Brevo](https://www.brevo.com), [CrateDB](https://cratedb.com), [DeepL](https://www.deepl.com), [Elasticsearch](https://www.elastic.co/products/elasticsearch), [Element](https://element.io), [GoCardless](https://gocardless.com)
-- **desktop**: [Arduino](https://www.arduino.cc), [Godot Engine](https://godotengine.org), [JetBrains IntelliJ Platform](https://www.jetbrains.com/idea/), [KiCad](https://www.kicad.org), [Proton VPN](https://protonvpn.com), [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/)
+- **cloud**: [Adyen](https://www.adyen.com), [Aleph Alpha](https://aleph-alpha.com), [Authier](https://www.authier.pm/), [Brevo](https://www.brevo.com), [CrateDB](https://cratedb.com), [DeepL](https://www.deepl.com), [Elasticsearch](https://www.elastic.co/products/elasticsearch), [Element](https://element.io)
+- **desktop**: [Arduino](https://www.arduino.cc), [Authier](https://www.authier.pm/), [Godot Engine](https://godotengine.org), [JetBrains IntelliJ Platform](https://www.jetbrains.com/idea/), [KiCad](https://www.kicad.org), [Proton VPN](https://protonvpn.com), [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/)
 - **hardware**: [Arduino](https://www.arduino.cc), [Home Assistant](https://www.home-assistant.io), [Nitrokey](https://www.nitrokey.com), [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/), [SumUp](https://www.sumup.com)
 - **library**: [Jina AI](https://jina.ai)
 - **managed**: [CrateDB](https://cratedb.com), [Elasticsearch](https://www.elastic.co/products/elasticsearch), [Hetzner Cloud](https://www.hetzner.com/cloud/), [IONOS Cloud](https://cloud.ionos.com/), [OVHcloud](https://www.ovhcloud.com/), [Qdrant](https://qdrant.tech), [Scaleway](https://www.scaleway.com/), [SurrealDB](https://surrealdb.com)
@@ -186,7 +187,7 @@ Common use cases: `accept European payment methods`, `bill subscriptions`, `supp
 
 ## Browse by License
 
-- **AGPL-3.0**: [Grafana](https://grafana.com), [Hanko](https://www.hanko.io), [Lago](https://www.getlago.com), [Nextcloud](https://nextcloud.com), [Passbolt](https://www.passbolt.com), [Plausible Analytics](https://plausible.io), [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/)
+- **AGPL-3.0**: [Authier](https://www.authier.pm/), [Grafana](https://grafana.com), [Hanko](https://www.hanko.io), [Lago](https://www.getlago.com), [Nextcloud](https://nextcloud.com), [Passbolt](https://www.passbolt.com), [Plausible Analytics](https://plausible.io), [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/)
 - **Apache-2.0**: [CrateDB](https://cratedb.com), [Element](https://element.io), [Home Assistant](https://www.home-assistant.io), [Qdrant](https://qdrant.tech), [ZITADEL](https://zitadel.com)
 - **Apache-2.0 and JetBrains terms**: [JetBrains IntelliJ Platform](https://www.jetbrains.com/idea/)
 - **Business Source License**: [SurrealDB](https://surrealdb.com)
@@ -214,6 +215,7 @@ Common use cases: `accept European payment methods`, `bill subscriptions`, `supp
 - **add SSO**: [ZITADEL](https://zitadel.com)
 - **alert on incidents**: [Grafana](https://grafana.com)
 - **analyze operational data**: [Elasticsearch](https://www.elastic.co/products/elasticsearch)
+- **approve new vault devices**: [Authier](https://www.authier.pm/)
 - **audit access**: [Passbolt](https://www.passbolt.com)
 - **automate internal processes**: [n8n](https://n8n.io)
 - **avoid ad-funded mail**: [Proton Mail](https://proton.me/mail)
@@ -245,7 +247,6 @@ Common use cases: `accept European payment methods`, `bill subscriptions`, `supp
 - **connect APIs**: [n8n](https://n8n.io)
 - **create schematics**: [KiCad](https://www.kicad.org)
 - **debug JVM applications**: [JetBrains IntelliJ Platform](https://www.jetbrains.com/idea/)
-- **debug production incidents**: [Netdata](https://www.netdata.cloud)
 
 ## Maintenance
 

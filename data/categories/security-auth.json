@@ -10,6 +10,36 @@
   ],
   "entries": [
     {
+      "name": "Authier",
+      "category": "security-auth",
+      "homepage": "https://www.authier.pm/",
+      "repository": "https://github.com/authier-pm/authier",
+      "description": "Open-source password manager for credentials and TOTP codes with client-side encryption and trusted-device approval.",
+      "origin": {
+        "country": "Czech Republic",
+        "region": "EU",
+        "evidence": "Authier's GitHub organization lists the Czech Republic, and its privacy policy states that Authier operates from Czechia."
+      },
+      "github": null,
+      "tags": ["password-manager", "totp", "browser-extension", "privacy", "typescript"],
+      "useCases": ["manage developer credentials", "store TOTP codes", "approve new vault devices", "use browser password autofill"],
+      "deployment": ["cloud", "desktop"],
+      "pricingModel": "free",
+      "license": "AGPL-3.0",
+      "isOpenSource": true,
+      "curation": {
+        "confidence": "medium",
+        "maintenance": "active",
+        "notes": "European maintainer origin is supported by the public organization location and privacy policy; no independent security audit is claimed."
+      },
+      "sources": [
+        "https://www.authier.pm/",
+        "https://www.authier.pm/privacy-policy",
+        "https://github.com/authier-pm",
+        "https://github.com/authier-pm/authier"
+      ]
+    },
+    {
       "name": "ZITADEL",
       "category": "security-auth",
       "homepage": "https://zitadel.com",
@@ -136,4 +166,3 @@
     }
   ]
 }
-
