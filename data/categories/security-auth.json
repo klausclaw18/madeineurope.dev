@@ -24,7 +24,7 @@
       "tags": ["password-manager", "totp", "browser-extension", "privacy", "typescript"],
       "useCases": ["manage developer credentials", "store TOTP codes", "approve new vault devices", "use browser password autofill"],
       "deployment": ["cloud", "desktop"],
-      "pricingModel": "free",
+      "pricingModel": "freemium",
       "license": "AGPL-3.0",
       "isOpenSource": true,
       "curation": {

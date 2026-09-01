@@ -64,7 +64,7 @@ Common use cases: `add passkeys and SSO`, `manage secrets and passwords`, `prote
 
 | Tool | Category | Origin | Model | Developer use cases |
 | --- | --- | --- | --- | --- |
-| [Authier](https://www.authier.pm/) | Security & Auth | Czech Republic | open-source, free, cloud, desktop | manage developer credentials; store TOTP codes; approve new vault devices |
+| [Authier](https://www.authier.pm/) | Security & Auth | Czech Republic | open-source, freemium, cloud, desktop | manage developer credentials; store TOTP codes; approve new vault devices |
 | [Hanko](https://www.hanko.io) | Security & Auth | Germany | open-source, open-core, cloud, self-hosted | add passkeys; replace passwords; build login flows |
 | [Nitrokey](https://www.nitrokey.com) | Security & Auth | Germany | open-source, hardware, hardware | use hardware-backed MFA; protect signing keys; secure developer laptops |
 | [Passbolt](https://www.passbolt.com) | Security & Auth | Luxembourg | open-source, open-core, cloud, self-hosted | share team passwords; self-host password management; manage developer credentials |
