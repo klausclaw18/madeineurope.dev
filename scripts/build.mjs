@@ -49,6 +49,7 @@ const ICONS = {
   'communication-email': '📬',
   'ai-ml': '🤖',
   'payments-billing': '💳',
+  'maps-location': '🗺️',
 };
 // Lucide icon name per category, for crisp vector iconography.
 const LUCIDE_ICONS = {
@@ -61,6 +62,7 @@ const LUCIDE_ICONS = {
   'communication-email': 'mail',
   'ai-ml': 'bot',
   'payments-billing': 'credit-card',
+  'maps-location': 'map-pin',
 };
 const lucideSpan = (name) => `<span data-lucide="${esc(name)}"></span>`;
 
@@ -156,16 +158,13 @@ const renderToolCard = (e, opts = {}) => {
         <dt>${t('dir_origin')}</dt><dd>${esc(e.origin?.country || '')}</dd>
         <dt>${t('dir_license')}</dt><dd>${esc(e.license || t('dir_closed_source'))}</dd>
         <dt>${t('dir_pricing')}</dt><dd>${esc(enumLabel('pricing', e.pricingModel))}</dd>
-        <dt>${t('dir_deployment')}</dt><dd>${deployment}</dd>
-        ${github}
-        ${category}
+        <dt>${t('dir_deployment')}</dt><dd>${deployment}</dd>${github ? `\n        ${github}` : ''}${category ? `\n        ${category}` : ''}
       </dl>
       ${renderTags(e.tags)}
       ${renderTags(e.useCases, 'tool-usecases')}
       ${e.origin?.evidence ? `<p class="tool-evidence">${esc(e.origin.evidence)}</p>` : ''}
       <div class="tool-footer">
-        <a class="home" href="${esc(e.homepage)}" target="_blank" rel="noopener"><span data-lucide="external-link"></span> ${t('dir_view_homepage')}</a>
-        ${e.repository ? `<a class="repo" href="${esc(e.repository)}" target="_blank" rel="noopener"><span data-lucide="github"></span> ${t('dir_view_repo')}</a>` : ''}
+        <a class="home" href="${esc(e.homepage)}" target="_blank" rel="noopener"><span data-lucide="external-link"></span> ${t('dir_view_homepage')}</a>${e.repository ? `\n        <a class="repo" href="${esc(e.repository)}" target="_blank" rel="noopener"><span data-lucide="github"></span> ${t('dir_view_repo')}</a>` : ''}
       </div>
     </article>`;
 };

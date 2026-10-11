@@ -4,8 +4,8 @@ This catalog is generated from `data/` and is meant for developers browsing the 
 
 Last research pass: **2026-06-20**
 
-- **43** tools and services
-- **9** developer categories
+- **44** tools and services
+- **10** developer categories
 - **17** represented origins
 - **26** entries flagged as open-source or open components
 - **18** self-hostable entries
@@ -21,6 +21,7 @@ Last research pass: **2026-06-20**
 - [Communication & Email](#communication-email) - 5 entries
 - [AI & ML](#ai-ml) - 5 entries
 - [Payments & Billing](#payments-billing) - 5 entries
+- [Maps & Location](#maps-location) - 1 entry
 
 ## Lookup Shortcuts
 
@@ -153,6 +154,16 @@ Common use cases: `accept European payment methods`, `bill subscriptions`, `supp
 | [Mollie](https://www.mollie.com) | Payments & Billing | Netherlands | closed/source-available, commercial, cloud, api | accept iDEAL; process subscriptions; add payment links |
 | [SumUp](https://www.sumup.com) | Payments & Billing | United Kingdom / Germany | closed/source-available, commercial, cloud, api, hardware | accept in-person payments; sell online; invoice customers |
 
+## Maps & Location
+
+European mapping APIs, geocoding services, routing engines, and location SDKs for web and mobile applications.
+
+Common use cases: `embed interactive maps`, `geocode addresses`, `calculate routes`, `build navigation apps`
+
+| Tool | Category | Origin | Model | Developer use cases |
+| --- | --- | --- | --- | --- |
+| [HERE Technologies](https://www.here.com/) | Maps & Location | Netherlands | closed/source-available, freemium, cloud, api, library | embed interactive maps; geocode addresses; search places |
+
 ## Browse by Country
 
 - **Austria / Germany**: [CrateDB](https://cratedb.com)
@@ -165,7 +176,7 @@ Common use cases: `accept European payment methods`, `bill subscriptions`, `supp
 - **Greece / United States**: [Netdata](https://www.netdata.cloud)
 - **Italy**: [Arduino](https://www.arduino.cc)
 - **Luxembourg**: [Passbolt](https://www.passbolt.com)
-- **Netherlands**: [Adyen](https://www.adyen.com), [Elasticsearch](https://www.elastic.co/products/elasticsearch), [Godot Engine](https://godotengine.org), [Mollie](https://www.mollie.com)
+- **Netherlands**: [Adyen](https://www.adyen.com), [Elasticsearch](https://www.elastic.co/products/elasticsearch), [Godot Engine](https://godotengine.org), [HERE Technologies](https://www.here.com/), [Mollie](https://www.mollie.com)
 - **New Zealand / Germany presence**: [Matomo](https://matomo.org)
 - **Spain**: [Penpot](https://penpot.app)
 - **Sweden**: [Grafana](https://grafana.com)
@@ -175,11 +186,11 @@ Common use cases: `accept European payment methods`, `bill subscriptions`, `supp
 
 ## Browse by Deployment
 
-- **api**: [Adyen](https://www.adyen.com), [Aleph Alpha](https://aleph-alpha.com), [Brevo](https://www.brevo.com), [DeepL](https://www.deepl.com), [GoCardless](https://gocardless.com), [Jina AI](https://jina.ai), [Mailjet](https://www.mailjet.com), [Mistral AI](https://mistral.ai)
+- **api**: [Adyen](https://www.adyen.com), [Aleph Alpha](https://aleph-alpha.com), [Brevo](https://www.brevo.com), [DeepL](https://www.deepl.com), [GoCardless](https://gocardless.com), [HERE Technologies](https://www.here.com/), [Jina AI](https://jina.ai), [Mailjet](https://www.mailjet.com)
 - **cloud**: [Adyen](https://www.adyen.com), [Aleph Alpha](https://aleph-alpha.com), [Brevo](https://www.brevo.com), [CrateDB](https://cratedb.com), [DeepL](https://www.deepl.com), [Elasticsearch](https://www.elastic.co/products/elasticsearch), [Element](https://element.io), [GoCardless](https://gocardless.com)
 - **desktop**: [Arduino](https://www.arduino.cc), [Godot Engine](https://godotengine.org), [JetBrains IntelliJ Platform](https://www.jetbrains.com/idea/), [KiCad](https://www.kicad.org), [Proton VPN](https://protonvpn.com), [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/)
 - **hardware**: [Arduino](https://www.arduino.cc), [Home Assistant](https://www.home-assistant.io), [Nitrokey](https://www.nitrokey.com), [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/), [SumUp](https://www.sumup.com)
-- **library**: [Jina AI](https://jina.ai)
+- **library**: [HERE Technologies](https://www.here.com/), [Jina AI](https://jina.ai)
 - **managed**: [CrateDB](https://cratedb.com), [Elasticsearch](https://www.elastic.co/products/elasticsearch), [Hetzner Cloud](https://www.hetzner.com/cloud/), [IONOS Cloud](https://cloud.ionos.com/), [OVHcloud](https://www.ovhcloud.com/), [Qdrant](https://qdrant.tech), [Scaleway](https://www.scaleway.com/), [SurrealDB](https://surrealdb.com)
 - **on-prem**: [Nextcloud](https://nextcloud.com)
 - **self-hosted**: [CrateDB](https://cratedb.com), [Elasticsearch](https://www.elastic.co/products/elasticsearch), [Element](https://element.io), [Grafana](https://grafana.com), [Hanko](https://www.hanko.io), [Home Assistant](https://www.home-assistant.io), [Lago](https://www.getlago.com), [Matomo](https://matomo.org)
@@ -201,6 +212,7 @@ Common use cases: `accept European payment methods`, `bill subscriptions`, `supp
 - **Mixed open-source clients**: [Proton Mail](https://proton.me/mail), [Proton VPN](https://protonvpn.com)
 - **Mixed open-source hardware/software**: [Nitrokey](https://www.nitrokey.com)
 - **MPL-2.0**: [Penpot](https://penpot.app)
+- **Proprietary / HERE Platform Terms**: [HERE Technologies](https://www.here.com/)
 - **Proprietary / service**: [Adyen](https://www.adyen.com), [Aleph Alpha](https://aleph-alpha.com), [Brevo](https://www.brevo.com), [DeepL](https://www.deepl.com), [GoCardless](https://gocardless.com), [Hetzner Cloud](https://www.hetzner.com/cloud/), [IONOS Cloud](https://cloud.ionos.com/), [Mailjet](https://www.mailjet.com)
 - **Sustainable Use License / Enterprise License**: [n8n](https://n8n.io)
 
@@ -229,6 +241,7 @@ Common use cases: `accept European payment methods`, `bill subscriptions`, `supp
 - **build login flows**: [Hanko](https://www.hanko.io)
 - **build multi-tenant auth**: [ZITADEL](https://zitadel.com)
 - **build multilingual apps**: [DeepL](https://www.deepl.com)
+- **build navigation apps**: [HERE Technologies](https://www.here.com/)
 - **build RAG systems**: [Qdrant](https://qdrant.tech)
 - **build search experiences**: [Elasticsearch](https://www.elastic.co/products/elasticsearch)
 - **build sensors**: [Arduino](https://www.arduino.cc)
@@ -237,6 +250,7 @@ Common use cases: `accept European payment methods`, `bill subscriptions`, `supp
 - **buy managed hosting**: [IONOS Cloud](https://cloud.ionos.com/)
 - **buy managed infrastructure**: [OVHcloud](https://www.ovhcloud.com/)
 - **buy open security devices**: [Nitrokey](https://www.nitrokey.com)
+- **calculate routes**: [HERE Technologies](https://www.here.com/)
 - **call European LLM APIs**: [Mistral AI](https://mistral.ai)
 - **collaborate with frontend teams**: [Penpot](https://penpot.app)
 - **collect per-second metrics**: [Netdata](https://www.netdata.cloud)
@@ -244,8 +258,6 @@ Common use cases: `accept European payment methods`, `bill subscriptions`, `supp
 - **combine document and graph data**: [SurrealDB](https://surrealdb.com)
 - **connect APIs**: [n8n](https://n8n.io)
 - **create schematics**: [KiCad](https://www.kicad.org)
-- **debug JVM applications**: [JetBrains IntelliJ Platform](https://www.jetbrains.com/idea/)
-- **debug production incidents**: [Netdata](https://www.netdata.cloud)
 
 ## Maintenance
 

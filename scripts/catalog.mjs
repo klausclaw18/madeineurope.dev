@@ -83,7 +83,8 @@ lines.push('');
 lines.push('## Browse by Category');
 lines.push('');
 for (const category of categories) {
-  lines.push(`- [${category.name}](#${anchor(category.name)}) - ${(category.entries || []).length} entries`);
+  const count = (category.entries || []).length;
+  lines.push(`- [${category.name}](#${anchor(category.name)}) - ${count} ${count === 1 ? 'entry' : 'entries'}`);
 }
 lines.push('');
 lines.push('## Lookup Shortcuts');

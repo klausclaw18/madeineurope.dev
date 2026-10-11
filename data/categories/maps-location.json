@@ -1,0 +1,44 @@
+{
+  "id": "maps-location",
+  "name": "Maps & Location",
+  "description": "European mapping APIs, geocoding services, routing engines, and location SDKs for web and mobile applications.",
+  "categoryUseCases": [
+    "embed interactive maps",
+    "geocode addresses",
+    "calculate routes",
+    "build navigation apps"
+  ],
+  "entries": [
+    {
+      "name": "HERE Technologies",
+      "category": "maps-location",
+      "homepage": "https://www.here.com/",
+      "description": "Mapping and location platform with APIs and SDKs for interactive maps, geocoding, place search, routing, and navigation.",
+      "origin": {
+        "country": "Netherlands",
+        "region": "EU",
+        "evidence": "Official imprint lists HERE Global B.V. in Eindhoven, Netherlands (Dutch commercial registry 17070436). European-based with mixed European, US, and Japanese ownership."
+      },
+      "tags": ["maps", "geocoding", "routing", "navigation", "location-api", "sdk"],
+      "useCases": ["embed interactive maps", "geocode addresses", "search places", "calculate routes", "build navigation apps"],
+      "deployment": ["cloud", "api", "library"],
+      "pricingModel": "freemium",
+      "license": "Proprietary / HERE Platform Terms",
+      "isOpenSource": false,
+      "curation": {
+        "confidence": "high",
+        "maintenance": "active",
+        "notes": "Reviewed 2026-10-11. Inclusion is based on the Dutch legal entity. HERE lists European shareholders Audi, BMW, and Mercedes-Benz alongside Intel (US) and Mitsubishi, NTT, and Pioneer (Japan). Free entry-level access and usage-based paid plans; plan limits and excluded use cases apply."
+      },
+      "sources": [
+        "https://www.here.com/en-gb/terms/imprint-impressum",
+        "https://www.here.com/developer/javascript-api",
+        "https://www.here.com/products",
+        "https://www.here.com/get-started",
+        "https://www.here.com/get-started/pricing/rps-limits-excluded-use-cases",
+        "https://legal.here.com/us-en/terms/here-platform-terms",
+        "https://assets.here.com/x7rx8ayph7ee/d3218b5d-c6b6-4ef5-8026-2d8ed61b9a9f/9da003908ab6facffbee383316235753/here_ces2025_final.pdf"
+      ]
+    }
+  ]
+}

@@ -49,6 +49,11 @@
       "id": "payments-billing",
       "name": "Payments & Billing",
       "file": "./categories/payments-billing.json"
+    },
+    {
+      "id": "maps-location",
+      "name": "Maps & Location",
+      "file": "./categories/maps-location.json"
     }
   ]
 }
