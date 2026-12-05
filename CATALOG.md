@@ -4,7 +4,7 @@ This catalog is generated from `data/` and is meant for developers browsing the 
 
 Last research pass: **2026-06-20**
 
-- **44** tools and services
+- **47** tools and services
 - **10** developer categories
 - **17** represented origins
 - **26** entries flagged as open-source or open components
@@ -14,8 +14,8 @@ Last research pass: **2026-06-20**
 
 - [Developer Tools](#developer-tools) - 4 entries
 - [Cloud & Hosting](#cloud-hosting) - 5 entries
-- [Security & Auth](#security-auth) - 5 entries
-- [Analytics & Monitoring](#analytics-monitoring) - 4 entries
+- [Security & Auth](#security-auth) - 6 entries
+- [Analytics & Monitoring](#analytics-monitoring) - 6 entries
 - [Hardware & IoT](#hardware-iot) - 5 entries
 - [Databases & Storage](#databases-storage) - 5 entries
 - [Communication & Email](#communication-email) - 5 entries
@@ -69,6 +69,7 @@ Common use cases: `add passkeys and SSO`, `manage secrets and passwords`, `prote
 | [Nitrokey](https://www.nitrokey.com) | Security & Auth | Germany | open-source, hardware, hardware | use hardware-backed MFA; protect signing keys; secure developer laptops |
 | [Passbolt](https://www.passbolt.com) | Security & Auth | Luxembourg | open-source, open-core, cloud, self-hosted | share team passwords; self-host password management; manage developer credentials |
 | [Proton VPN](https://protonvpn.com) | Security & Auth | Switzerland | open-source, freemium, desktop, cloud | secure developer traffic; test regional access; protect remote work |
+| [TrustCaptcha](https://www.trustcomponent.com/en/products/captcha) | Security & Auth | Germany | closed/source-available, freemium, cloud, api | protect signup forms; verify CAPTCHA tokens on the backend |
 | [ZITADEL](https://zitadel.com) | Security & Auth | Switzerland | open-source, open-core, cloud, self-hosted | add SSO; build multi-tenant auth; manage OIDC/OAuth |
 
 ## Analytics & Monitoring
@@ -83,6 +84,8 @@ Common use cases: `monitor production systems`, `build dashboards`, `measure pro
 | [Matomo](https://matomo.org) | Analytics & Monitoring | New Zealand / Germany presence | open-source, open-core, cloud, self-hosted | replace Google Analytics; self-host analytics; own visitor data |
 | [Netdata](https://www.netdata.cloud) | Analytics & Monitoring | Greece / United States | open-source, open-core, cloud, self-hosted | monitor servers; debug production incidents; collect per-second metrics |
 | [Plausible Analytics](https://plausible.io) | Analytics & Monitoring | Estonia | open-source, open-core, cloud, self-hosted | measure traffic without cookies; self-host simple analytics; reduce analytics script weight |
+| [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) | Analytics & Monitoring | Germany | closed/source-available, freemium, cloud, api | measure website traffic; track conversion goals |
+| [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) | Analytics & Monitoring | Germany | closed/source-available, freemium, cloud, api | monitor production endpoints; publish service availability |
 
 ## Hardware & IoT
 
@@ -212,6 +215,7 @@ Common use cases: `embed interactive maps`, `geocode addresses`, `calculate rout
 - **Mixed open-source clients**: [Proton Mail](https://proton.me/mail), [Proton VPN](https://protonvpn.com)
 - **Mixed open-source hardware/software**: [Nitrokey](https://www.nitrokey.com)
 - **MPL-2.0**: [Penpot](https://penpot.app)
+- **Proprietary**: [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics), [TrustCaptcha](https://www.trustcomponent.com/en/products/captcha), [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring)
 - **Proprietary / HERE Platform Terms**: [HERE Technologies](https://www.here.com/)
 - **Proprietary / service**: [Adyen](https://www.adyen.com), [Aleph Alpha](https://aleph-alpha.com), [Brevo](https://www.brevo.com), [DeepL](https://www.deepl.com), [GoCardless](https://gocardless.com), [Hetzner Cloud](https://www.hetzner.com/cloud/), [IONOS Cloud](https://cloud.ionos.com/), [Mailjet](https://www.mailjet.com)
 - **Sustainable Use License / Enterprise License**: [n8n](https://n8n.io)

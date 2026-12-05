@@ -176,6 +176,45 @@
         "Embedding-APIs nutzen"
       ],
       "evidence": "Jina AI hat Berliner Wurzeln und europäische KI-/Such-Infrastrukturpräsenz."
+    },
+    "TrustCaptcha": {
+      "description": "Schützt Webformulare und Anmeldungen mit einem Proof-of-Work-Widget. Das Backend prüft das zurückgegebene Token.",
+      "tags": [
+        "Captcha",
+        "Botschutz",
+        "Formulare"
+      ],
+      "useCases": [
+        "Registrierungsformulare schützen",
+        "CAPTCHA-Tokens im Backend prüfen"
+      ],
+      "evidence": "Das Impressum nennt die Trustcaptcha GmbH in München als Anbieterin (HRB 287710)."
+    },
+    "TrustComponent Monitoring": {
+      "description": "Prüft die Erreichbarkeit von Websites und APIs, meldet Ausfälle und zeigt Störungen auf gehosteten Statusseiten an.",
+      "tags": [
+        "Verfügbarkeit",
+        "Monitoring",
+        "Statusseiten"
+      ],
+      "useCases": [
+        "Produktivsysteme überwachen",
+        "Dienstverfügbarkeit veröffentlichen"
+      ],
+      "evidence": "Das Impressum nennt die Trustcaptcha GmbH in München als Anbieterin (HRB 287710)."
+    },
+    "TrustAnalytics": {
+      "description": "Erfasst Websitezugriffe, eigene Ereignisse und Conversion-Ziele. Die Webanalyse wird in der EU gehostet und verwendet standardmäßig keine Cookies.",
+      "tags": [
+        "Webanalyse",
+        "Ereignisse",
+        "Datenschutz"
+      ],
+      "useCases": [
+        "Websitezugriffe messen",
+        "Conversion-Ziele auswerten"
+      ],
+      "evidence": "Das Impressum nennt die Trustcaptcha GmbH in München als Anbieterin (HRB 287710)."
     }
   },
   "topProjects": {
