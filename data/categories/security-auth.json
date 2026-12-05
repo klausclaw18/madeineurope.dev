@@ -133,6 +133,31 @@
         "notes": "Also appears in Hardware & IoT because it is both a security and hardware vendor."
       },
       "sources": ["https://www.nitrokey.com", "https://github.com/Nitrokey"]
+    },
+    {
+      "name": "TrustCaptcha",
+      "category": "security-auth",
+      "homepage": "https://www.trustcomponent.com/en/products/captcha",
+      "repository": null,
+      "description": "Protect web forms and sign-ins with a proof-of-work widget and verify the resulting token on the server.",
+      "origin": {
+        "country": "Germany",
+        "region": "EU",
+        "evidence": "The legal notice identifies the provider as Trustcaptcha GmbH, registered in Munich, Germany (HRB 287710)."
+      },
+      "github": null,
+      "tags": ["captcha", "bot-protection", "forms"],
+      "useCases": ["protect signup forms", "verify CAPTCHA tokens on the backend"],
+      "deployment": ["cloud", "api"],
+      "pricingModel": "freemium",
+      "license": "Proprietary",
+      "isOpenSource": false,
+      "curation": {
+        "confidence": "high",
+        "maintenance": "active",
+        "notes": "The free plan is restricted to non-commercial use. Paid plans are available for commercial sites."
+      },
+      "sources": ["https://www.trustcomponent.com/en/legal/legal-notice", "https://www.trustcomponent.com/en/products/captcha", "https://www.trustcomponent.com/en/products/captcha/pricing"]
     }
   ]
 }

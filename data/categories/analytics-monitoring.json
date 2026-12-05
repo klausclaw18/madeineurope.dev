@@ -128,6 +128,56 @@
         "notes": "Highly starred and maintained, but not treated as Europe-primary in top-five ranking because current legal status is US-based."
       },
       "sources": ["https://api.github.com/repos/netdata/netdata", "https://www.netdata.cloud/privacy/"]
+    },
+    {
+      "name": "TrustComponent Monitoring",
+      "category": "analytics-monitoring",
+      "homepage": "https://www.trustcomponent.com/en/products/monitoring",
+      "repository": null,
+      "description": "Check website and API availability, receive outage alerts and share incident updates on hosted status pages.",
+      "origin": {
+        "country": "Germany",
+        "region": "EU",
+        "evidence": "The legal notice identifies the provider as Trustcaptcha GmbH, registered in Munich, Germany (HRB 287710)."
+      },
+      "github": null,
+      "tags": ["uptime", "monitoring", "status-pages"],
+      "useCases": ["monitor production endpoints", "publish service availability"],
+      "deployment": ["cloud", "api"],
+      "pricingModel": "freemium",
+      "license": "Proprietary",
+      "isOpenSource": false,
+      "curation": {
+        "confidence": "high",
+        "maintenance": "active",
+        "notes": "The free plan includes ten monitors at five-minute intervals and one status page."
+      },
+      "sources": ["https://www.trustcomponent.com/en/legal/legal-notice", "https://www.trustcomponent.com/en/products/monitoring", "https://www.trustcomponent.com/en/products/monitoring/pricing"]
+    },
+    {
+      "name": "TrustAnalytics",
+      "category": "analytics-monitoring",
+      "homepage": "https://www.trustcomponent.com/en/products/analytics",
+      "repository": null,
+      "description": "Measure website traffic, custom events and conversion goals with EU-hosted analytics that runs without cookies by default.",
+      "origin": {
+        "country": "Germany",
+        "region": "EU",
+        "evidence": "The legal notice identifies the provider as Trustcaptcha GmbH, registered in Munich, Germany (HRB 287710)."
+      },
+      "github": null,
+      "tags": ["web-analytics", "events", "privacy"],
+      "useCases": ["measure website traffic", "track conversion goals"],
+      "deployment": ["cloud", "api"],
+      "pricingModel": "freemium",
+      "license": "Proprietary",
+      "isOpenSource": false,
+      "curation": {
+        "confidence": "high",
+        "maintenance": "active",
+        "notes": "The free plan covers one website and 10,000 combined page views and events per month."
+      },
+      "sources": ["https://www.trustcomponent.com/en/legal/legal-notice", "https://www.trustcomponent.com/en/products/analytics", "https://www.trustcomponent.com/en/products/analytics/pricing"]
     }
   ]
 }
