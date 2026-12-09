@@ -133,7 +133,31 @@
         "notes": "Useful for hardware-assisted payments and merchant tooling; verify API fit per project."
       },
       "sources": ["https://www.sumup.com", "https://github.com/sumup"]
+    },
+    {
+      "name": "OpenLup",
+      "category": "payments-billing",
+      "homepage": "https://openlup.com",
+      "repository": "https://github.com/openlup/openlup",
+      "description": "Open-source AI commerce engine with subscriptions built in: checkout, renewals, dunning, payment recovery and customer self-service as TypeScript packages for Node.js and PostgreSQL.",
+      "origin": {
+        "country": "Poland",
+        "region": "EU",
+        "evidence": "OpenLup is built and maintained by Bart Roszkowski, a founder based in Poland, under the openlup GitHub and npm organizations."
+      },
+      "github": null,
+      "tags": ["subscriptions", "recurring-billing", "dunning", "ecommerce", "typescript"],
+      "useCases": ["bill subscriptions", "recover failed payments", "run checkout in your own code", "self-host commerce on PostgreSQL"],
+      "deployment": ["self-hosted"],
+      "pricingModel": "free",
+      "license": "Apache-2.0",
+      "isOpenSource": true,
+      "curation": {
+        "confidence": "medium",
+        "maintenance": "active",
+        "notes": "Stable 1.x open-source commerce engine published on npm; founder-led project from Poland."
+      },
+      "sources": ["https://openlup.com", "https://github.com/openlup/openlup", "https://www.npmjs.com/org/openlup", "https://www.linkedin.com/in/roszkowski/"]
     }
   ]
 }
-

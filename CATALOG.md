@@ -4,11 +4,11 @@ This catalog is generated from `data/` and is meant for developers browsing the 
 
 Last research pass: **2026-06-20**
 
-- **44** tools and services
+- **45** tools and services
 - **10** developer categories
-- **17** represented origins
-- **26** entries flagged as open-source or open components
-- **18** self-hostable entries
+- **18** represented origins
+- **27** entries flagged as open-source or open components
+- **19** self-hostable entries
 
 ## Browse by Category
 
@@ -20,7 +20,7 @@ Last research pass: **2026-06-20**
 - [Databases & Storage](#databases-storage) - 5 entries
 - [Communication & Email](#communication-email) - 5 entries
 - [AI & ML](#ai-ml) - 5 entries
-- [Payments & Billing](#payments-billing) - 5 entries
+- [Payments & Billing](#payments-billing) - 6 entries
 - [Maps & Location](#maps-location) - 1 entry
 
 ## Lookup Shortcuts
@@ -152,6 +152,7 @@ Common use cases: `accept European payment methods`, `bill subscriptions`, `supp
 | [GoCardless](https://gocardless.com) | Payments & Billing | United Kingdom | closed/source-available, commercial, cloud, api | collect subscriptions; use SEPA Direct Debit; process recurring invoices |
 | [Lago](https://www.getlago.com) | Payments & Billing | France | open-source, open-core, cloud, self-hosted | meter usage; bill subscriptions; build usage-based pricing |
 | [Mollie](https://www.mollie.com) | Payments & Billing | Netherlands | closed/source-available, commercial, cloud, api | accept iDEAL; process subscriptions; add payment links |
+| [OpenLup](https://openlup.com) | Payments & Billing | Poland | open-source, free, self-hosted | bill subscriptions; recover failed payments; run checkout in your own code |
 | [SumUp](https://www.sumup.com) | Payments & Billing | United Kingdom / Germany | closed/source-available, commercial, cloud, api, hardware | accept in-person payments; sell online; invoice customers |
 
 ## Maps & Location
@@ -178,6 +179,7 @@ Common use cases: `embed interactive maps`, `geocode addresses`, `calculate rout
 - **Luxembourg**: [Passbolt](https://www.passbolt.com)
 - **Netherlands**: [Adyen](https://www.adyen.com), [Elasticsearch](https://www.elastic.co/products/elasticsearch), [Godot Engine](https://godotengine.org), [HERE Technologies](https://www.here.com/), [Mollie](https://www.mollie.com)
 - **New Zealand / Germany presence**: [Matomo](https://matomo.org)
+- **Poland**: [OpenLup](https://openlup.com)
 - **Spain**: [Penpot](https://penpot.app)
 - **Sweden**: [Grafana](https://grafana.com)
 - **Switzerland**: [Home Assistant](https://www.home-assistant.io), [Proton Mail](https://proton.me/mail), [Proton VPN](https://protonvpn.com), [ZITADEL](https://zitadel.com)
@@ -198,7 +200,7 @@ Common use cases: `embed interactive maps`, `geocode addresses`, `calculate rout
 ## Browse by License
 
 - **AGPL-3.0**: [Grafana](https://grafana.com), [Hanko](https://www.hanko.io), [Lago](https://www.getlago.com), [Nextcloud](https://nextcloud.com), [Passbolt](https://www.passbolt.com), [Plausible Analytics](https://plausible.io), [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/)
-- **Apache-2.0**: [CrateDB](https://cratedb.com), [Element](https://element.io), [Home Assistant](https://www.home-assistant.io), [Qdrant](https://qdrant.tech), [ZITADEL](https://zitadel.com)
+- **Apache-2.0**: [CrateDB](https://cratedb.com), [Element](https://element.io), [Home Assistant](https://www.home-assistant.io), [OpenLup](https://openlup.com), [Qdrant](https://qdrant.tech), [ZITADEL](https://zitadel.com)
 - **Apache-2.0 and JetBrains terms**: [JetBrains IntelliJ Platform](https://www.jetbrains.com/idea/)
 - **Business Source License**: [SurrealDB](https://surrealdb.com)
 - **Elastic License / AGPL portions**: [Elasticsearch](https://www.elastic.co/products/elasticsearch)
@@ -229,7 +231,7 @@ Common use cases: `embed interactive maps`, `geocode addresses`, `calculate rout
 - **audit access**: [Passbolt](https://www.passbolt.com)
 - **automate internal processes**: [n8n](https://n8n.io)
 - **avoid ad-funded mail**: [Proton Mail](https://proton.me/mail)
-- **bill subscriptions**: [Lago](https://www.getlago.com)
+- **bill subscriptions**: [Lago](https://www.getlago.com), [OpenLup](https://openlup.com)
 - **build AI agents**: [n8n](https://n8n.io)
 - **build AI assistants**: [Mistral AI](https://mistral.ai)
 - **build AI search**: [Jina AI](https://jina.ai)
